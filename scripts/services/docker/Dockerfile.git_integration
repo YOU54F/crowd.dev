@@ -94,4 +94,4 @@ RUN chmod +x ./src/runner.sh \
 
 EXPOSE 8085
 
-CMD ["./src/runner.sh"]
+ENTRYPOINT ["/usr/crowd/app/src/runner.sh"]
